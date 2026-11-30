@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio institucional inspirado no Grupo Ferrero - Projeto Acadêmico de Sistemas para Internet." />
+  <title>Grupo Ferrero | Portfólio Institucional (Projeto Acadêmico)</title>
+
+  <!-- Google Fonts: Identidade Editorial e Moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons (Framework) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- CSS Customizado -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- CABEÇALHO E NAVEGAÇÃO -->
+  <header id="topo" class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-ferrero" aria-label="Navegação Principal">
+      <div class="container">
+        <!-- Logotipo Tipográfico Estilizado (Sem uso de arquivo proprietário) -->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+          <span class="brand-emblem" aria-hidden="true">F</span>
+          <div class="d-flex flex-column">
+            <span class="brand-title">FERRERO</span>
+            <span class="brand-subtitle">PORTFÓLIO ACADÊMICO</span>
+          </div>
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar menu de navegação">
+          <i class="bi bi-list text-gold fs-1"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link active" href="#inicio">Início</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sobre">Sobre</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#produtos">Produtos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfólio &amp; Projetos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link btn-nav-contato px-3" href="#contato">Contato</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main>
+
+    <!-- SEÇÃO HERO / INÍCIO -->
+    <section id="inicio" class="hero-section d-flex align-items-center">
+      <div class="container py-5">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <span class="badge badge-ferrero mb-3">
+              <i class="bi bi-award me-1"></i> Tradição, Qualidade &amp; Inovação desde 1946
+            </span>
+            <h1 class="display-4 fw-bold text-white mb-3">
+              A arte da confeitaria italiana que encanta gerações no mundo todo.
+            </h1>
+            <p class="lead text-cream-soft mb-4">
+              Conheça o portfólio de marcas icônicas, o compromisso com cadeias produtivas sustentáveis e a excelência industrial do Grupo Ferrero®.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#produtos" class="btn btn-gold btn-lg px-4">
+                Explorar Marcas <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+              <a href="#portfolio" class="btn btn-outline-light btn-lg px-4">
+                Projetos &amp; Sustentabilidade
+              </a>
+            </div>
+            <p class="small text-white-50 mt-4 mb-0">
+              * Página desenvolvida exclusivamente para fins educacionais (Sistemas para Internet).
+            </p>
+          </div>
+
+          <div class="col-lg-5">
+            <!-- Cartão Visual Decorativo em CSS/SVG (Zero risco de copyright) -->
+            <div class="hero-showcase-card p-4 p-md-5 text-center">
+              <div class="praline-orb mx-auto mb-4" aria-hidden="true">
+                <div class="praline-inner">
+                  <i class="bi bi-gem text-gold fs-1"></i>
+                </div>
+              </div>
+              <h2 class="h4 text-gold mb-2">Excelência em Cada Detalhe</h2>
+              <p class="small text-cream-soft mb-4">
+                Seleção rigorosa de avelãs, cacau sustentável e processos de qualidade reconhecidos em mais de 170 países.
+              </p>
+              <div class="row g-2 text-center border-top border-gold-subtle pt-3">
+                <div class="col-4">
+                  <strong class="d-block h5 text-white mb-0">1946</strong>
+                  <span class="small text-gold">Fundação</span>
+                </div>
+                <div class="col-4 border-start border-end border-gold-subtle">
+                  <strong class="d-block h5 text-white mb-0">+170</strong>
+                  <span class="small text-gold">Países</span>
+                </div>
+                <div class="col-4">
+                  <strong class="d-block h5 text-white mb-0">+35</strong>
+                  <span class="small text-gold">Marcas</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE -->
+    <section id="sobre" class="section-padding bg-cream">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6">
+            <span class="section-kicker">Nossa História</span>
+            <h2 class="section-title mb-3">De uma confeitaria em Alba para o mundo</h2>
+            <p class="text-muted">
+              A história do <strong>Grupo Ferrero®</strong> começou em 1946, na cidade de Alba, região do Piemonte, Itália, quando Pietro Ferrero transformou a confeitaria artesanal com receitas criativas à base de avelãs e cacau.
+            </p>
+            <p class="text-muted">
+              Guiada pelo lema <em>"Trabalhar, Criar, Doar"</em>, a organização consolidou-se como uma das líderes globais do setor de alimentos doces embalados, unindo tradição familiar, pesquisa tecnológica e responsabilidade socioambiental.
+            </p>
+
+            <div class="row g-3 mt-3">
+              <div class="col-sm-6">
+                <div class="pillar-box p-3 h-100">
+                  <i class="bi bi-shield-check text-ferrero-red fs-4 mb-2 d-block"></i>
+                  <h3 class="h6 fw-bold mb-1">Qualidade &amp; Frescor</h3>
+                  <p class="small text-muted mb-0">Controle integral da matéria-prima até o ponto de venda.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="pillar-box p-3 h-100">
+                  <i class="bi bi-globe-americas text-ferrero-red fs-4 mb-2 d-block"></i>
+                  <h3 class="h6 fw-bold mb-1">Presença Global</h3>
+                  <p class="small text-muted mb-0">Fábricas e centros agrícolas nos cinco continentes, incluindo o Brasil.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="timeline-card p-4 p-md-5">
+              <h3 class="h5 text-brown fw-bold mb-4">Marcos Históricos da Empresa</h3>
+              <ul class="list-unstyled timeline-list mb-0">
+                <li class="mb-3 pb-3 border-bottom">
+                  <span class="badge bg-ferrero-brown mb-1">1946</span>
+                  <h4 class="h6 fw-bold mb-1">Fundação em Alba (Itália)</h4>
+                  <p class="small text-muted mb-0">Criação da <em>Pasta Gianduja</em>, precursora dos cremes de avelã modernos.</p>
+                </li>
+                <li class="mb-3 pb-3 border-bottom">
+                  <span class="badge bg-ferrero-brown mb-1">1964</span>
+                  <h4 class="h6 fw-bold mb-1">Lançamento de Nutella®</h4>
+                  <p class="small text-muted mb-0">Michele Ferrero aprimora a receita e cria um ícone mundial do café da manhã.</p>
+                </li>
+                <li class="mb-3 pb-3 border-bottom">
+                  <span class="badge bg-ferrero-brown mb-1">1968 - 1982</span>
+                  <h4 class="h6 fw-bold mb-1">Kinder®, Tic Tac® e Ferrero Rocher®</h4>
+                  <p class="small text-muted mb-0">Expansão internacional com linhas dedicadas ao público infantil e presentes finos.</p>
+                </li>
+                <li>
+                  <span class="badge bg-ferrero-red mb-1">Atualidade</span>
+                  <h4 class="h6 fw-bold mb-1">Sustentabilidade e Inovação</h4>
+                  <p class="small text-muted mb-0">Compromisso com embalagens recicláveis e rastreabilidade 100% sustentável do cacau.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO SERVIÇOS / PRODUTOS -->
+    <section id="produtos" class="section-padding bg-white">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5">
+          <span class="section-kicker">Linhas &amp; Marcas</span>
+          <h2 class="section-title">Produtos Icônicos</h2>
+          <p class="text-muted">
+            Conheça algumas das principais marcas registradas do Grupo Ferrero®. Clique em <strong>"Ficha Técnica"</strong> para visualizar os detalhes de cada linha.
+          </p>
+        </div>
+
+        <div class="row g-4" id="lista-produtos">
+          <!-- Produto 1 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="card product-card h-100">
+              <div class="product-banner banner-rocher">
+                <i class="bi bi-stars fs-1 text-gold"></i>
+                <span class="product-tag">Praliné Premium</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 fw-bold text-brown">Ferrero Rocher®</h3>
+                <p class="small text-muted flex-grow-1">
+                  Avelã inteira torrada envolta em recheio cremoso, wafer crocante e cobertura de chocolate ao leite com pedaços de avelã.
+                </p>
+                <button type="button" class="btn btn-outline-brown btn-sm mt-2 btn-detalhe-produto" data-produto="rocher">
+                  <i class="bi bi-eye me-1"></i> Ficha Técnica
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Produto 2 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="card product-card h-100">
+              <div class="product-banner banner-nutella">
+                <i class="bi bi-cup-hot fs-1 text-white"></i>
+                <span class="product-tag">Creme de Avelã</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 fw-bold text-brown">Nutella®</h3>
+                <p class="small text-muted flex-grow-1">
+                  O creme de avelã com cacau mais famoso do mundo, elaborado com 7 ingredientes selecionados e sem corantes artificiais.
+                </p>
+                <button type="button" class="btn btn-outline-brown btn-sm mt-2 btn-detalhe-produto" data-produto="nutella">
+                  <i class="bi bi-eye me-1"></i> Ficha Técnica
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Produto 3 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="card product-card h-100">
+              <div class="product-banner banner-kinder">
+                <i class="bi bi-emoji-smile fs-1 text-white"></i>
+                <span class="product-tag">Linha Infantil &amp; Família</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 fw-bold text-brown">Kinder®</h3>
+                <p class="small text-muted flex-grow-1">
+                  Porções pensadas para momentos em família, combinando chocolate ao leite de alta qualidade e recheio lácteo suave.
+                </p>
+                <button type="button" class="btn btn-outline-brown btn-sm mt-2 btn-detalhe-produto" data-produto="kinder">
+                  <i class="bi bi-eye me-1"></i> Ficha Técnica
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Produto 4 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="card product-card h-100">
+              <div class="product-banner banner-tictac">
+                <i class="bi bi-droplet-half fs-1 text-brown"></i>
+                <span class="product-tag">Refrescância</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 fw-bold text-brown">Tic Tac®</h3>
+                <p class="small text-muted flex-grow-1">
+                  Pastilhas refrescantes com sabores variados em embalagem prática e icônica, presentes no dia a dia desde 1969.
+                </p>
+                <button type="button" class="btn btn-outline-brown btn-sm mt-2 btn-detalhe-produto" data-produto="tictac">
+                  <i class="bi bi-eye me-1"></i> Ficha Técnica
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO PORTFÓLIO (PROJETOS CORPORATIVOS, INOVAÇÃO E SUSTENTABILIDADE) -->
+    <section id="portfolio" class="section-padding bg-cream">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3">
+          <div>
+            <span class="section-kicker">Iniciativas &amp; Cases</span>
+            <h2 class="section-title mb-0">Portfólio de Projetos Corporativos</h2>
+          </div>
+
+          <!-- Filtro Interativo JavaScript -->
+          <div class="btn-group flex-wrap" role="group" aria-label="Filtrar projetos do portfólio">
+            <button type="button" class="btn btn-filter active" data-filter="todos">Todos</button>
+            <button type="button" class="btn btn-filter" data-filter="sustentabilidade">Sustentabilidade</button>
+            <button type="button" class="btn btn-filter" data-filter="inovacao">Inovação</button>
+            <button type="button" class="btn btn-filter" data-filter="social">Impacto Social</button>
+          </div>
+        </div>
+
+        <div class="row g-4" id="grid-portfolio">
+          <!-- Case 1 -->
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="sustentabilidade">
+            <article class="card portfolio-card h-100">
+              <div class="card-body p-4">
+                <span class="badge bg-success-subtle text-success mb-2">Sustentabilidade</span>
+                <h3 class="h5 fw-bold text-brown">Ferrero Farming Values</h3>
+                <p class="small text-muted">
+                  Programa global de rastreabilidade agrícola para cacau, avelãs e óleo de palma, garantindo agricultura regenerativa e apoio direto aos produtores rurais.
+                </p>
+                <ul class="small text-muted ps-3 mb-0">
+                  <li>100% do cacau rastreado até a fazenda de origem</li>
+                  <li>Preservação da biodiversidade e combate ao desmatamento</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- Case 2 -->
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="inovacao">
+            <article class="card portfolio-card h-100">
+              <div class="card-body p-4">
+                <span class="badge bg-warning-subtle text-dark mb-2">Inovação Industrial</span>
+                <h3 class="h5 fw-bold text-brown">Embalagens Eco-Design 2025+</h3>
+                <p class="small text-muted">
+                  Pesquisa e desenvolvimento de materiais monocomponentes para tornar mais de 90% das embalagens do grupo reutilizáveis, recicláveis ou compostáveis.
+                </p>
+                <ul class="small text-muted ps-3 mb-0">
+                  <li>Redução de plásticos virgens na cadeia logística</li>
+                  <li>Parcerias com centros de pesquisa de materiais</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- Case 3 -->
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="social">
+            <article class="card portfolio-card h-100">
+              <div class="card-body p-4">
+                <span class="badge bg-danger-subtle text-danger mb-2">Impacto Social</span>
+                <h3 class="h5 fw-bold text-brown">Kinder Joy of Moving</h3>
+                <p class="small text-muted">
+                  Projeto internacional de responsabilidade social que incentiva crianças e famílias a praticarem atividades físicas lúdicas em escolas e comunidades.
+                </p>
+                <ul class="small text-muted ps-3 mb-0">
+                  <li>Presente em mais de 30 países, incluindo o Brasil</li>
+                  <li>Metodologia desenvolvida com universidades de educação física</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- Case 4 -->
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="inovacao">
+            <article class="card portfolio-card h-100">
+              <div class="card-body p-4">
+                <span class="badge bg-warning-subtle text-dark mb-2">Inovação &amp; Logística</span>
+                <h3 class="h5 fw-bold text-brown">Planta Industrial de Poços de Caldas (MG)</h3>
+                <p class="small text-muted">
+                  Unidade fabril brasileira equipada com tecnologia de ponta para produção local, abastecimento do Mercosul e eficiência energética.
+                </p>
+                <ul class="small text-muted ps-3 mb-0">
+                  <li>Automação de controle térmico e qualidade</li>
+                  <li>Geração de empregos e desenvolvimento regional</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- Case 5 -->
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="sustentabilidade">
+            <article class="card portfolio-card h-100">
+              <div class="card-body p-4">
+                <span class="badge bg-success-subtle text-success mb-2">Sustentabilidade</span>
+                <h3 class="h5 fw-bold text-brown">Descarbonização &amp; Energia Renovável</h3>
+                <p class="small text-muted">
+                  Meta corporativa validada pela <em>Science Based Targets initiative (SBTi)</em> para redução de emissões de carbono nas operações industriais.
+                </p>
+                <ul class="small text-muted ps-3 mb-0">
+                  <li>Eletricidade 100% renovável nas fábricas europeias e expansão global</li>
+                  <li>Otimização de rotas logísticas de baixo impacto</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- Case 6 -->
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="social">
+            <article class="card portfolio-card h-100">
+              <div class="card-body p-4">
+                <span class="badge bg-danger-subtle text-danger mb-2">Impacto Social</span>
+                <h3 class="h5 fw-bold text-brown">Fundação Piera, Pietro e Giovanni Ferrero</h3>
+                <p class="small text-muted">
+                  Instituição dedicada ao apoio de ex-colaboradores, promoção da cultura, artes e pesquisa científica em Alba, na Itália.
+                </p>
+                <ul class="small text-muted ps-3 mb-0">
+                  <li>Programas de saúde e bem-estar para aposentados</li>
+                  <li>Exposições culturais e bolsas acadêmicas</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="section-padding bg-white">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <span class="section-kicker">Fale Conosco</span>
+            <h2 class="section-title mb-3">Canal de Atendimento &amp; Parcerias</h2>
+            <p class="text-muted">
+              Tem dúvidas sobre o portfólio de produtos, iniciativas de sustentabilidade ou deseja enviar uma mensagem de demonstração? Preencha o formulário ao lado.
+            </p>
+
+            <div class="contact-info-box p-4 mt-4">
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <i class="bi bi-building text-gold fs-4"></i>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Sede Corporativa (Referência)</h3>
+                  <p class="small text-muted mb-0">Piazzale Pietro Ferrero 1, 12051 Alba (CN), Itália</p>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <i class="bi bi-geo-alt text-gold fs-4"></i>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Operação Brasil (Referência)</h3>
+                  <p class="small text-muted mb-0">Poços de Caldas - MG &amp; Escritório Corporativo em São Paulo - SP</p>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3">
+                <i class="bi bi-info-circle text-ferrero-red fs-4"></i>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Nota Acadêmica</h3>
+                  <p class="small text-muted mb-0">
+                    Este formulário possui finalidade estritamente ilustrativa (front-end), sem envio real de dados a servidores externos.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="card form-card p-4 p-md-5">
+              <form id="formContato" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="nome" class="form-label fw-semibold">Nome Completo *</label>
+                    <input type="text" class="form-control" id="nome" placeholder="Ex: Maria Silva" required />
+                    <div class="invalid-feedback">Por favor, informe seu nome completo.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="email" class="form-label fw-semibold">E-mail *</label>
+                    <input type="email" class="form-control" id="email" placeholder="nome@exemplo.com" required />
+                    <div class="invalid-feedback">Informe um endereço de e-mail válido.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="assunto" class="form-label fw-semibold">Área de Interesse *</label>
+                    <select class="form-select" id="assunto" required>
+                      <option value="" selected disabled>Selecione uma opção...</option>
+                      <option value="produtos">Informações sobre Produtos</option>
+                      <option value="sustentabilidade">Projetos de Sustentabilidade</option>
+                      <option value="comercial">Parcerias Comerciais</option>
+                      <option value="academico">Avaliação Acadêmica do Projeto</option>
+                    </select>
+                    <div class="invalid-feedback">Selecione uma área de interesse.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="telefone" class="form-label fw-semibold">Telefone (Opcional)</label>
+                    <input type="tel" class="form-control" id="telefone" placeholder="(00) 00000-0000" />
+                  </div>
+
+                  <div class="col-12">
+                    <label for="mensagem" class="form-label fw-semibold">Mensagem *</label>
+                    <textarea class="form-control" id="mensagem" rows="4" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                    <div class="invalid-feedback">Por favor, digite sua mensagem.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="aceiteAcademico" required />
+                      <label class="form-check-label small text-muted" for="aceiteAcademico">
+                        Estou ciente de que esta página é um <strong>projeto estudantil sem fins lucrativos</strong> e não representa um canal oficial do Grupo Ferrero®. *
+                      </label>
+                      <div class="invalid-feedback">Você deve confirmar ciência do caráter acadêmico.</div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 mt-4">
+                    <button type="submit" class="btn btn-ferrero-primary btn-lg w-100">
+                      <i class="bi bi-send me-2"></i> Simular Envio de Mensagem
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Alerta de Feedback (Exibido via JS) -->
+                <div id="feedbackContato" class="alert alert-success mt-4 d-none" role="alert">
+                  <i class="bi bi-check-circle-fill me-2"></i>
+                  <strong>Simulação concluída!</strong> Os campos foram validados com sucesso (nenhum dado foi transmitido externamente, conforme requisito do projeto).
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ COM PROTEÇÃO DE DIREITOS AUTORAIS -->
+  <footer class="footer-ferrero text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-gold-subtle">
+        <div class="col-lg-4">
+          <span class="brand-title d-block mb-2">FERRERO</span>
+          <p class="small text-cream-soft">
+            Página de portfólio institucional desenvolvida como trabalho acadêmico para a disciplina de Desenvolvimento Web (2º Período - Sistemas para Internet).
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h3 class="h6 text-gold fw-bold mb-3">Navegação</h3>
+          <ul class="list-unstyled small footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h3 class="h6 text-gold fw-bold mb-3">Marcas Citadas</h3>
+          <ul class="list-unstyled small text-cream-soft">
+            <li>Ferrero Rocher®</li>
+            <li>Nutella®</li>
+            <li>Kinder®</li>
+            <li>Tic Tac®</li>
+            <li>Raffaello®</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h3 class="h6 text-gold fw-bold mb-3">Ficha Acadêmica</h3>
+          <p class="small text-cream-soft mb-1"><strong>Curso:</strong> Sistemas para Internet (2º Período)</p>
+          <p class="small text-cream-soft mb-1"><strong>Stack:</strong> HTML5, CSS3, JS ES6 &amp; Bootstrap 5</p>
+          <p class="small text-cream-soft mb-0"><strong>Autores:</strong> [ALAOR SOARES JUNIOR, ANA NICOLLY FARIA ARAUJO, MARIA VITORIA MARQUES DOS SANTOS, Sarah Cristhynne Marques Sousa]</p>
+        </div>
+      </div>
+
+      <!-- AVISO LEGAL OBRIGATÓRIO DE DIREITOS AUTORAIS E PROPRIEDADE INTELECTUAL -->
+      <div class="legal-disclaimer p-3 mt-4 rounded">
+        <p class="small mb-2">
+          <strong>AVISO LEGAL E DIREITOS AUTORAIS (DISCLAIMER ACADÊMICO):</strong>
+          Este website é um projeto estritamente educacional, desenvolvido sem fins lucrativos ou comerciais para avaliação acadêmica. <strong>Este não é o site oficial do Grupo Ferrero</strong> e não possui qualquer vínculo, endosso, patrocínio ou afiliação com a empresa.
+        </p>
+        <p class="small mb-0">
+          <strong>Propriedade Intelectual:</strong> Os nomes <em>Ferrero®</em>, <em>Ferrero Rocher®</em>, <em>Nutella®</em>, <em>Kinder®</em>, <em>Tic Tac®</em>, <em>Raffaello®</em> e todas as demais marcas mencionadas são marcas registradas de propriedade exclusiva do <strong>Ferrero Group / Ferrero International S.A.</strong> Todos os direitos reservados aos seus respectivos detentores. Os elementos gráficos utilizados nesta página são ilustrações autorais em CSS/SVG criadas exclusivamente para fins didáticos.
+        </p>
+      </div>
+
+      <div class="text-center small text-white-50 mt-4">
+        &copy; <span id="anoAtual"></span> Projeto Acadêmico - Sistemas para Internet. Todos os direitos das marcas citadas pertencem ao Grupo Ferrero®.
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL INTERATIVO DE FICHA TÉCNICA DOS PRODUTOS -->
+  <div class="modal fade" id="produtoModal" tabindex="-1" aria-labelledby="produtoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header bg-ferrero-brown text-white">
+          <h3 class="modal-title h5" id="produtoModalLabel">Detalhes do Produto</h3>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body p-4" id="produtoModalBody">
+          <!-- Conteúdo preenchido dinamicamente via JavaScript -->
+        </div>
+        <div class="modal-footer bg-light justify-content-between">
+          <span class="small text-muted">Marca registrada do Grupo Ferrero®</span>
+          <button type="button" class="btn btn-ferrero-primary btn-sm" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Script Customizado -->
+  <script src="js/script.js"></script>
+</body>
+</html>
