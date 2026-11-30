@@ -1,0 +1,383 @@
+/* ==========================================================================
+   IDENTIDADE VISUAL INSPIRADA NO GRUPO FERRERO
+   Paleta: Marrom Cacau, Dourado Metálico, Vermelho Ferrero e Creme
+   ========================================================================== */
+
+:root {
+  --ferrero-brown-dark: #240e07;
+  --ferrero-brown: #3d1c10;
+  --ferrero-gold: #c89b3c;
+  --ferrero-gold-light: #e2be6b;
+  --ferrero-red: #c8102e;
+  --ferrero-cream: #faf6f0;
+  --text-dark: #2b211e;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-dark);
+  background-color: #ffffff;
+  line-height: 1.65;
+}
+
+h1, h2, h3, .brand-title {
+  font-family: var(--font-display);
+}
+
+/* Utilitários de Cores */
+.bg-cream { background-color: var(--ferrero-cream); }
+.bg-ferrero-brown { background-color: var(--ferrero-brown); }
+.bg-ferrero-red { background-color: var(--ferrero-red); }
+.text-brown { color: var(--ferrero-brown); }
+.text-gold { color: var(--ferrero-gold); }
+.text-ferrero-red { color: var(--ferrero-red); }
+.text-cream-soft { color: #ede4d8; }
+.border-gold-subtle { border-color: rgba(200, 155, 60, 0.25) !important; }
+.max-w-700 { max-width: 700px; }
+
+.section-padding {
+  padding: 5rem 0;
+}
+
+.section-kicker {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ferrero-red);
+  margin-bottom: 0.5rem;
+}
+
+.section-title {
+  color: var(--ferrero-brown);
+  font-weight: 700;
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+}
+
+/* ==========================================================================
+   CABEÇALHO E NAVEGAÇÃO
+   ========================================================================== */
+.navbar-ferrero {
+  background-color: var(--ferrero-brown-dark);
+  border-bottom: 2px solid var(--ferrero-gold);
+  padding: 0.85rem 0;
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.navbar-ferrero.scrolled {
+  background-color: rgba(36, 14, 7, 0.97);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+.brand-emblem {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--ferrero-gold-light), var(--ferrero-gold));
+  color: var(--ferrero-brown-dark);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.35rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(200, 155, 60, 0.4);
+}
+
+.brand-title {
+  color: #ffffff;
+  font-size: 1.35rem;
+  letter-spacing: 2.5px;
+  line-height: 1.1;
+}
+
+.brand-subtitle {
+  color: var(--ferrero-gold);
+  font-size: 0.62rem;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
+
+.navbar-ferrero .nav-link {
+  color: #f3ece2;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.25s ease;
+}
+
+.navbar-ferrero .nav-link:hover,
+.navbar-ferrero .nav-link.active {
+  color: var(--ferrero-gold-light);
+}
+
+.btn-nav-contato {
+  border: 1px solid var(--ferrero-gold);
+  border-radius: 50px;
+  color: var(--ferrero-gold-light) !important;
+}
+
+.btn-nav-contato:hover {
+  background-color: var(--ferrero-gold);
+  color: var(--ferrero-brown-dark) !important;
+}
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+.hero-section {
+  min-height: 85vh;
+  background: radial-gradient(circle at top right, #532615 0%, var(--ferrero-brown-dark) 75%);
+  position: relative;
+  overflow: hidden;
+}
+
+.badge-ferrero {
+  background-color: rgba(200, 155, 60, 0.16);
+  color: var(--ferrero-gold-light);
+  border: 1px solid rgba(200, 155, 60, 0.45);
+  padding: 0.5rem 0.95rem;
+  font-weight: 500;
+  border-radius: 50px;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, var(--ferrero-gold-light), var(--ferrero-gold));
+  color: var(--ferrero-brown-dark);
+  font-weight: 700;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(200, 155, 60, 0.35);
+  color: var(--ferrero-brown-dark);
+}
+
+.hero-showcase-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(200, 155, 60, 0.35);
+  border-radius: 20px;
+  backdrop-filter: blur(8px);
+}
+
+.praline-orb {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #e5c372, #9e7322);
+  padding: 6px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.praline-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: var(--ferrero-brown-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   SEÇÃO SOBRE & TIMELINE
+   ========================================================================== */
+.pillar-box {
+  background-color: #ffffff;
+  border-radius: 12px;
+  border-left: 4px solid var(--ferrero-gold);
+  box-shadow: 0 4px 14px rgba(36, 14, 7, 0.05);
+}
+
+.timeline-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid rgba(61, 28, 16, 0.1);
+  box-shadow: 0 10px 30px rgba(36, 14, 7, 0.07);
+}
+
+/* ==========================================================================
+   CARDS DE PRODUTOS
+   ========================================================================== */
+.product-card {
+  border: 1px solid rgba(61, 28, 16, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(36, 14, 7, 0.12);
+}
+
+.product-banner {
+  height: 145px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  gap: 0.4rem;
+}
+
+.banner-rocher { background: linear-gradient(135deg, #3d1c10, #6d3a1c); }
+.banner-nutella { background: linear-gradient(135deg, #b80d28, #4b1e11); }
+.banner-kinder { background: linear-gradient(135deg, #d9381e, #f28500); }
+.banner-tictac { background: linear-gradient(135deg, #d8efe2, #f5e6c4); }
+
+.product-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.2rem 0.65rem;
+  border-radius: 50px;
+  background-color: rgba(255, 255, 255, 0.88);
+  color: var(--ferrero-brown-dark);
+}
+
+.btn-outline-brown {
+  border: 1.5px solid var(--ferrero-brown);
+  color: var(--ferrero-brown);
+  font-weight: 600;
+}
+
+.btn-outline-brown:hover {
+  background-color: var(--ferrero-brown);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   PORTFÓLIO E FILTROS
+   ========================================================================== */
+.btn-filter {
+  border: 1px solid rgba(61, 28, 16, 0.25);
+  color: var(--ferrero-brown);
+  background-color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.btn-filter:hover,
+.btn-filter.active {
+  background-color: var(--ferrero-brown);
+  color: var(--ferrero-gold-light);
+  border-color: var(--ferrero-brown);
+}
+
+.portfolio-card {
+  border: none;
+  border-top: 4px solid var(--ferrero-gold);
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(36, 14, 7, 0.06);
+  transition: transform 0.25s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-4px);
+}
+
+.portfolio-item.hidden-item {
+  display: none;
+}
+
+/* ==========================================================================
+   CONTATO E RODAPÉ
+   ========================================================================== */
+.contact-info-box {
+  background-color: var(--ferrero-cream);
+  border-radius: 14px;
+  border: 1px solid rgba(200, 155, 60, 0.3);
+}
+
+.form-card {
+  border: 1px solid rgba(61, 28, 16, 0.12);
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(36, 14, 7, 0.07);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--ferrero-gold);
+  box-shadow: 0 0 0 0.22rem rgba(200, 155, 60, 0.25);
+}
+
+.btn-ferrero-primary {
+  background-color: var(--ferrero-brown);
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-ferrero-primary:hover {
+  background-color: var(--ferrero-red);
+  color: #ffffff;
+}
+
+.footer-ferrero {
+  background-color: var(--ferrero-brown-dark);
+  border-top: 3px solid var(--ferrero-gold);
+}
+
+.footer-links li {
+  margin-bottom: 0.45rem;
+}
+
+.footer-links a {
+  color: #ede4d8;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--ferrero-gold-light);
+}
+
+.legal-disclaimer {
+  background-color: rgba(255, 255, 255, 0.06);
+  border-left: 4px solid var(--ferrero-red);
+  color: #e6dcd0;
+  line-height: 1.55;
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE (MOBILE, TABLET E DESKTOP)
+   ========================================================================== */
+@media (max-width: 991.98px) {
+  .hero-section {
+    min-height: auto;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .btn-nav-contato {
+    display: inline-block;
+    margin-top: 0.5rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .section-padding {
+    padding: 3.5rem 0;
+  }
+
+  .btn-group {
+    width: 100%;
+  }
+
+  .btn-group .btn-filter {
+    flex: 1 1 auto;
+    font-size: 0.8rem;
+  }
+}
